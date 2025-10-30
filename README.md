@@ -15,7 +15,8 @@ https://samvednahomeopathy.com/
 http://ijahs.in/
 
 ## 🧠 Skills
-HTML | CSS | JavaScript | js | PHP | MySQL|CI|Laravel etc
+HTML | CSS | JavaScript |Java
+| PHP | MySQL|CI|Laravel etc
 
 📧 Email: mahitech2022@gmail.com 
 📱 WhatsApp: +91-7275177499
